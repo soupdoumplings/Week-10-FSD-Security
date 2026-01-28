@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+body {
+    background-color: #36Bbf9; /* Ocean Blue */
+    background-image: radial-gradient(circle, rgba(255,255,255,0.2) 2px, transparent 2.5px),
+                      radial-gradient(circle, rgba(255,255,255,0.2) 2px, transparent 2.5px);
+    background-size: 30px 30px;
+    background-position: 0 0, 15px 15px; /* Bubbles pattern */
+    font-family: 'Comic Sans MS', 'Fredoka One', cursive, sans-serif; /* Fun font */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.auth-container {
+    background-color: #F7E81E; /* SpongeBob Yellow */
+    border: 8px solid #834923; /* Pants Brown */
+    border-radius: 20px;
+    padding: 30px;
+    width: 350px;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.2);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* SpongeBob's Pores */
+.auth-container::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 60px;
+    height: 60px;
+    background-color: #d7c900;
+    border-radius: 50%;
+    opacity: 0.6;
+}
+.auth-container::after {
+    content: '';
+    position: absolute;
+    bottom: 40px;
+    left: 10px;
+    width: 30px;
+    height: 30px;
+    background-color: #d7c900;
+    border-radius: 50%;
+    opacity: 0.6;
+}
+
+h2 {
+    color: #834923;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    text-shadow: 2px 2px 0px #fff;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 3px solid #333;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: transform 0.2s;
+}
+
+input:focus {
+    transform: scale(1.02);
+    outline: none;
+    border-color: #F58Fa4;
+}
+
+.btn {
+    background-color: #F58Fa4; /* Patrick Pink */
+    color: #fff;
+    border: 3px solid #333;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.2s;
+    font-family: inherit;
+}
+
+.btn:hover {
+    background-color: #e06d86;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 0 #333;
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+.error-message {
+    color: #D80000; /* Plankton Red */
+    background: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 2px dashed #D80000;
+    font-weight: bold;
+}
+
+.links {
+    margin-top: 20px;
+}
+
+.links a {
+    color: #3aa6d0;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.dashboard-header {
+    background: #fff;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    border: 3px solid #333;
+}
